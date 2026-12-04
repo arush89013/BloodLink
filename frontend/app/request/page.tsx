@@ -37,9 +37,6 @@ export default function BloodRequestPage() {
   return (
     <main className="mx-auto max-w-5xl px-6 py-10 space-y-8">
       <div>
-        <span className="text-xs font-semibold uppercase tracking-wider text-red-600">
-          UI Wireframe • Patient / Hospital Section
-        </span>
         <h1 className="text-2xl font-bold text-slate-900">
           Submit Emergency Blood Request
         </h1>

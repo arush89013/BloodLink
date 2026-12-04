@@ -31,9 +31,6 @@ export default function DonorPortalPage() {
     <main className="mx-auto max-w-5xl px-6 py-10 space-y-8">
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
-          <span className="text-xs font-semibold uppercase tracking-wider text-red-600">
-            UI Wireframe • Donor Section
-          </span>
           <h1 className="text-2xl font-bold text-slate-900">Donor Portal</h1>
         </div>
         <button
